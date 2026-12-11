@@ -20,7 +20,7 @@ jobs:
       - name: Compile, build and push
         run: |
           mvn package 
-          docker build --tag ghcr.io/haibao2004/probe:latest 
+          docker build --tag ghcr.io/haibao2004/probe:latest .
           docker login --username haibao2004 --password $GITHUB_ACCESSTOKEN ghcr.io
           docker push ghcr.io/haibao2004/probe:latest
           
